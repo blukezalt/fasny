@@ -1,0 +1,137 @@
+html,
+body {
+  --footer-height: 200px;
+  
+  height: calc(100vh + var(--footer-height));
+  width: 100%;
+  margin: 0;
+  background: rgb(255, 255, 248);
+
+  display: flex;
+  flex-flow: column nowrap;
+
+  /* font styling */
+  font-family: 'Jost', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  color: rgb(10, 6, 24);
+}
+
+p,a,h1,h2,h3,h4,h5,h6 {
+  /* i hate the werid margin thing which it does automaticlly for some stupid reason */
+  margin: 0;
+}
+
+
+/* utility classes */
+.accent-text {
+  color: rgba(131, 104, 217, 1);
+}
+
+.row-flex {
+  display: flex;
+  flex-direction: row;
+}
+
+.collumn-flex {
+  display: flex;
+  flex-direction: column;
+}
+
+.wrap-flex {
+  flex-wrap: wrap;
+}
+
+
+/* text styling */
+.title {
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 51px;
+  letter-spacing: -1.69px;
+}
+
+.desc {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+
+  color: rgba(10, 6, 24, 0.9);
+}
+
+
+/* main */
+main {
+  flex: 1 1 auto;
+  margin: 36px 60px;
+}
+
+/* nav styling */
+nav {
+  position: sticky;
+  padding-left: 52px;
+  height: 56px;
+  border-bottom: 0.8px solid rgba(0, 0, 0, 0.16);
+
+  align-items: center;
+  gap: 8px;
+
+  flex: 0 1 auto;
+
+  a {
+    height: 28px;
+    width: fit-content;
+    padding: 0 12px;
+
+    background: rgb(255, 255, 255);
+    border-radius: 14px;
+    border: 1px rgb(184, 184, 184) solid;
+
+    font-size: 12px;
+    line-height: 28px;
+    text-decoration: none;
+    color: rgb(10, 6, 24);
+
+    transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  a:hover {
+    background: rgb(245, 245, 245);
+  }
+}
+
+.logo {
+  height: 36px;
+  width: 40px;
+}
+
+/* footer */
+footer {
+  display: flex;
+  padding: 28px 40px;
+  gap: 12px;
+  align-items: flex-start;
+
+  background: rgb(255, 255, 255);
+  border-top: 1px rgb(184, 184, 184) solid;
+
+  flex: 0 1 var(--footer-height);
+  height: var(--footer-height);
+
+  .footer-links {
+    display: flex;
+    gap: 12px 25%;
+    height: calc(var(--footer-height) - 28px - 20px - 28px);
+    width: calc(100% - 80px);
+
+    a {
+      text-decoration: none;
+      color: rgb(10, 6, 24);
+      font-size: 20px;
+      font-weight: 400;
+      width: fit-content;
+    }
+  }
+}

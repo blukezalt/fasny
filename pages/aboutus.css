@@ -1,0 +1,45 @@
+.photos {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 40px;
+
+  img {
+    border-radius: 50%
+  }
+}
+
+.text-boxes {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 20px;
+  
+  .name-text {
+    background: white;
+    border-color: rgb(131, 104, 217);
+  }
+}
+
+.contact-info {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.about-us {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.name-text {
+  width: 150px;
+  padding: 8px;
+  text-align: center;
+  font-size: 16px;
+  border-radius: 16px;
+  border: 1px rgb(184, 184, 184) solid;
+}

@@ -1,0 +1,121 @@
+/* reusable components */
+
+.arrow-button {
+  border: none;
+  outline: none;
+
+  height: 28px;
+  width: 42px;
+  padding: 8px 7px;
+
+  background: rgba(131, 104, 217, 1);
+  border-radius: 14px;
+
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.arrow-button:hover {
+  background: rgba(131, 104, 217, 0.8);
+  cursor: pointer;
+}
+
+.filter-button {
+  padding: 0 12px;
+  height: 28px;
+  width: fit-content;
+  
+  background: white;
+
+  outline: none;
+  border-radius: 6px;
+  border: 1px rgb(184, 184, 184) solid;
+
+  font-family: 'Jost', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.filter-button:hover {
+  background: rgb(245, 245, 245);
+  cursor: pointer
+}
+
+.icon-toggle-button {
+  border: none;
+  outline: 2px rgb(185, 168, 240) solid;
+
+  gap: 4px;
+  align-items: center;
+  padding: 0 12px;
+
+  height: 28px;
+  width: fit-content;
+
+  background: rgba(131, 104, 217, 1);
+  border-radius: 14px;
+
+  color: white;
+  font-family: 'Jost', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* specific classes */
+
+.hero-text-container {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 4px;
+}
+
+.search-container {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 8px;
+  margin-top: 20px;
+
+  .search-bar {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 16px;
+
+    padding-left: 28px;
+    padding-right: 14px;
+    align-items: center;
+
+    height: 48px;
+    width: fit-content;
+    background: white;
+    border-radius: 24px;
+    border: 1px rgb(184, 184, 184) solid;
+
+    input {
+      border: none;
+      outline: none;
+      field-sizing: content;
+
+      font-family: "Jost", sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 16px;
+      text-align: left;
+      color: rgb(10, 6, 24);
+    }
+
+  }
+
+  .filters-section {
+    gap: 8px;
+    align-items: center;
+    height: 28px;
+
+    .search-filters {
+      gap: 4px;
+      align-items: center;
+    }
+
+  }
+
+}

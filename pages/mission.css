@@ -1,0 +1,48 @@
+/* Info Section (2-column layout) */
+.info-section {
+  display: flex;
+  /* Flex layout */
+  justify-content: center;
+  /* Center all boxes */
+  align-items: flex-start;
+  /* Align boxes to top */
+
+  gap: 20px;
+  /* Gap between boxes */
+  padding: 50px;
+}
+
+.info-box {
+  background-color: #d4c2d3;
+  padding: 70px;
+  border-radius: 8px;
+  flex: 1;
+  /* Make each box equal width */
+  text-align: front;
+}
+
+#box1 {
+  position: fixed;
+  left: 20px;
+  width: 600px;
+  border-radius: 50px;
+  padding: 70px;
+}
+
+#box2 {
+  position: fixed;
+  bottom: 50px;
+  right: 20px;
+  width: 600px;
+  border-radius: 50px;
+  padding: 70px;
+  text-align: front;
+}
+
+.mission {
+  margin: auto;
+  width: 300px;
+  padding: 5px;
+  border-radius: 40px;
+  background-color: #dbbdd4;
+}

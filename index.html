@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- index.html -->
+  
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Local Services</title>
+  
+  <link href="index.css" rel="stylesheet" type="text/css" />
+  <link href="globals.css" rel="stylesheet" type="text/css" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- nav -->
+  <nav class="row-flex">
+    <img src="/logo.svg" alt="logo" class="logo">
+
+    <a href="/index.html">Home</a>
+    <a href="/pages/aboutus.html">About Us</a>
+    <a href="/pages/mission.html">Mission</a>
+  </nav>
+
+
+  <main>
+    <!-- title and desc -->
+    <div class="hero-text-container">
+      <h1 class="title">Find Local <br>Services <span class="accent-text">Near You.</span></h1>
+      <p class="desc">Find free services such as soup kitchens and mental health <br>resources for people in need.
+      </p>
+    </div>
+
+    <!-- search bar section -->
+    <div class="search-container">
+      <!-- search bar -->
+      <form class="search-bar" action="index.html">
+        <input type="text" placeholder="Zip Code">
+
+        <button id="search-button" class="arrow-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <path d="M1.33334 6.00001H10.6667M10.6667 6.00001L6.00001 1.33334M10.6667 6.00001L6.00001 10.6667"
+              stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </form>
+
+      <!-- filters -->
+      <div class="filters-section row-flex">
+        <button class="icon-toggle-button row-flex">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 16 14" fill="none">
+            <path
+              d="M2.66666 13V8.33333M2.66666 5.66667V1M8 13V7M8 4.33333V1M13.3333 13V9.66667M13.3333 7V1M0.666664 8.33333H4.66666M6 4.33333H10M11.3333 9.66667H15.3333"
+              stroke="white" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          Filters
+        </button>
+        <div class="search-filters row-flex">
+          <button class="filter-button">Soup Kitchen</button>
+          <button class="filter-button">Mental Health</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  
+  <!-- footer -->
+  <footer class="collumn-flex">
+    <div class="collumn-flex wrap-flex footer-links">
+      <a href="/pages/misson.html">Our Misson</a>
+      <a href="/pages/aboutus.html">About Us</a>
+      <a href="https://application.nycsyep.com/">SYEP</a>
+      <a href="https://www.laguardia.edu/ce/pre-college-and-high-school-equivalency/summer-youth-employment-program-syep-workshops-worksites/">LAGCC</a>
+      <a href="https://google.com/">example@example.com</a>
+      <a href="https://google.com/">example@example.com</a>
+      <a href="https://google.com/">example@example.com</a>
+      <a href="https://google.com/">example@example.com</a>
+    </div>
+    <p class="desc">© 2025 Something Something Team</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
